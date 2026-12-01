@@ -4,7 +4,7 @@ Data analyst (6+ yrs) building AI tools on top of real business data. Based in S
 
 ## Now building
 
-**FX Pricing & Valuation API 2.0**: an AI rebuild of a pricing platform I built at BCW Group, with an LLM tool-calling layer. 14-day build in public; repo coming soon.
+**FX Pricing & Valuation API 2.0**: an AI rebuild of a pricing platform I built, with an LLM tool-calling layer. 14-day build in public; repo coming soon.
 
 ## Background
 
